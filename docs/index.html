@@ -41,7 +41,7 @@
     "applicationCategory": "EducationalApplication",
     "operatingSystem": "Android 8+, Linux",
     "inLanguage": ["es", "arn"],
-    "softwareVersion": "1.0.0",
+    "softwareVersion": "1.0.1",
     "url": "https://dotngnix.github.io/MapuLingua/",
     "downloadUrl": "https://github.com/Dotngnix/MapuLingua/releases/latest",
     "image": "https://dotngnix.github.io/MapuLingua/img/og.png",
@@ -75,7 +75,7 @@
       {"@type": "Question", "name": "¿Mapudungun, mapuzugun y mapuzungun son lo mismo?",
        "acceptedAnswer": {"@type": "Answer", "text": "Sí. Son distintas formas de escribir el nombre de la lengua del pueblo mapuche. MapuLingua traduce entre esa lengua y el español."}},
       {"@type": "Question", "name": "¿MapuLingua necesita internet para traducir?",
-       "acceptedAnswer": {"@type": "Answer", "text": "No. El modelo de traducción viene dentro de la aplicación y traduce en tu propio teléfono o computador. Solo se conecta para revisar si hay una versión nueva."}},
+       "acceptedAnswer": {"@type": "Answer", "text": "No. En Linux el modelo viene dentro de la aplicación; en Android se descarga una sola vez al abrirla por primera vez. Después traduce en tu propio teléfono o computador sin internet, y solo se conecta para revisar si hay una versión nueva."}},
       {"@type": "Question", "name": "¿Es gratis?",
        "acceptedAnswer": {"@type": "Answer", "text": "Sí. MapuLingua es gratuito y no tiene publicidad. Si quieres apoyar el proyecto puedes invitarle un café al autor."}},
       {"@type": "Question", "name": "¿En qué dispositivos funciona?",
@@ -114,7 +114,7 @@
             <a class="boton principal" href="#descargar">Descargar gratis</a>
             <a class="boton secundario" href="https://github.com/Dotngnix/MapuLingua/releases/latest">Ver la última versión</a>
           </div>
-          <p class="nota">Versión 1.0.0 · Android y Linux · Windows próximamente</p>
+          <p class="nota">Versión 1.0.1 · Android y Linux · Windows próximamente</p>
         </div>
         <div class="capturas" aria-label="Capturas de la aplicación Android">
           <img src="img/app-es-mapu.webp" width="400" height="822" alt="MapuLingua en Android traduciendo una frase del español al mapudungun, con otras traducciones posibles">
@@ -175,8 +175,8 @@
           <article class="tarjeta">
             <div class="tarjeta-icono">✈</div>
             <h3>Sin conexión</h3>
-            <p>El modelo viene dentro de la aplicación. Úsala en el campo, en el aula o en el avión: no necesita señal
-              ni datos móviles.</p>
+            <p>Después de descargar el modelo una sola vez, traduce sin señal ni datos móviles: úsala en el campo, en
+              el aula o en el avión.</p>
           </article>
           <article class="tarjeta">
             <div class="tarjeta-icono">🔒</div>
@@ -213,10 +213,11 @@
         <div class="descargas">
           <article class="descarga">
             <h3>Android</h3>
-            <p class="req">Android 8 o superior · 3 GB de RAM · ≈ 380 MB</p>
+            <p class="req">Android 8 o superior · 3 GB de RAM · app de 26 MB</p>
             <a class="boton principal" href="https://github.com/Dotngnix/MapuLingua/releases/latest/download/MapuLingua-android.apk">Descargar APK</a>
             <p class="pasos">Abre el archivo en tu teléfono y permite instalar aplicaciones de esta fuente cuando
-              Android lo pida.</p>
+              Android lo pida. Al abrirla por primera vez descarga una sola vez el modelo de traducción (≈ 300 MB, mejor
+              con Wi-Fi); después traduce sin internet.</p>
           </article>
           <article class="descarga">
             <h3>Linux</h3>
@@ -263,8 +264,9 @@
         </details>
         <details>
           <summary>¿Necesita internet para traducir?</summary>
-          <p>No. El modelo de traducción viene dentro de la aplicación y traduce en tu propio teléfono o computador.
-            Solo se conecta para revisar si hay una versión nueva o si quieres descargar otro modelo.</p>
+          <p>No. En Linux el modelo viene dentro de la aplicación; en Android se descarga una sola vez al abrirla por
+            primera vez (≈ 300 MB). Después traduce en tu propio teléfono o computador sin internet, y solo se conecta
+            para revisar si hay una versión nueva o si quieres descargar otro modelo.</p>
         </details>
         <details>
           <summary>¿Es gratis?</summary>

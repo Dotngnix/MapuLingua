@@ -19,14 +19,14 @@ Entra en **[Releases → la última versión](../../releases/latest)** y descarg
 |---------|---------|---------------|
 | Windows 10/11 (64 bits) | `MapuLingua-windows-x64.zip` (próximamente) | Descomprime la carpeta donde quieras (por ejemplo en Documentos) y abre `MapuLingua.exe`. |
 | Linux (64 bits) | `MapuLingua-linux-x64.tar.gz` | `tar xzf MapuLingua-linux-x64.tar.gz` y ejecuta `MapuLingua/MapuLingua`. |
-| Android 8 o superior | `MapuLingua-android.apk` | Abre el archivo en el teléfono y permite instalar aplicaciones de esta fuente. |
+| Android 8 o superior | `MapuLingua-android.apk` (26 MB) | Abre el archivo en el teléfono y permite instalar aplicaciones de esta fuente. Al abrirla por primera vez descarga una sola vez el modelo de traducción (≈ 300 MB, mejor con Wi-Fi). |
 
 Requisitos aproximados: 2 GB de RAM libres en PC y 3 GB de RAM en el teléfono; 1,5 GB de disco en PC y 1 GB en el
 teléfono. La primera apertura tarda unos segundos mientras se carga el modelo.
 
 ## Modelos de traducción
 
-Cada aplicación trae un modelo incluido y funciona sin conexión desde el primer momento. En **Modelos** (pestaña en
+La aplicación de escritorio trae un modelo incluido y funciona sin conexión desde el primer momento; la de Android lo descarga una sola vez al abrirla por primera vez (así la APK pesa solo 26 MB) y después traduce sin conexión. En **Modelos** (pestaña en
 el escritorio, botón del chip en Android) puedes ver otros modelos: la aplicación mira la memoria de tu equipo **en
 el propio equipo** y te recomienda el que mejor calidad da sin ponerlo lento. Los modelos se descargan de la versión
 [`modelos`](../../releases/tag/modelos) de este repositorio, cifrados y con su firma comprobada.
