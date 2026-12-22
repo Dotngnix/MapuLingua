@@ -17,7 +17,7 @@ Entra en **[Releases → la última versión](../../releases/latest)** y descarg
 
 | Sistema | Archivo | Cómo instalar |
 |---------|---------|---------------|
-| Windows 10/11 (64 bits) | `MapuLingua-windows-x64.zip` (próximamente) | Descomprime la carpeta donde quieras (por ejemplo en Documentos) y abre `MapuLingua.exe`. |
+| Windows 10/11 (64 bits) | `MapuLingua-windows-x64.zip` | Descomprime la carpeta donde quieras (por ejemplo en Documentos) y abre `MapuLingua.exe`. Si aparece «Windows protegió su PC», elige «Más información» → «Ejecutar de todas formas». |
 | Linux (64 bits) | `MapuLingua-linux-x64.tar.gz` | `tar xzf MapuLingua-linux-x64.tar.gz` y ejecuta `MapuLingua/MapuLingua`. |
 | Android 8 o superior | `MapuLingua-android.apk` (26 MB) | Abre el archivo en el teléfono y permite instalar aplicaciones de esta fuente. Al abrirla por primera vez descarga una sola vez el modelo de traducción (≈ 300 MB, mejor con Wi-Fi). |
 
@@ -67,7 +67,7 @@ Augusta (1916) y D. Araya (CC BY-SA 4.0).
 ## Apoya el proyecto
 
 MapuLingua es gratuito y sin publicidad, fruto de años de investigación. Si te sirve, puedes apoyar su desarrollo
-(más datos, mejores modelos y la versión para Windows):
+(más datos y mejores modelos):
 
 <p align="center"><a href="https://paypal.me/dotngnix"><b>☕ Invítame un café</b></a></p>
 
