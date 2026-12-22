@@ -1,3 +1,5 @@
+<p align="center"><img src="icono.png" width="128" alt="Ícono de MapuLingua"></p>
+
 # MapuLingua — Traductor español ↔ mapudungun sin conexión
 
 MapuLingua traduce entre español y mapudungun **en tu propio equipo, sin internet**: el texto que escribes nunca
@@ -12,12 +14,26 @@ Entra en **[Releases → la última versión](../../releases/latest)** y descarg
 
 | Sistema | Archivo | Cómo instalar |
 |---------|---------|---------------|
-| Windows 10/11 (64 bits) | `MapuLingua-windows-x64.zip` | Descomprime la carpeta donde quieras (por ejemplo en Documentos) y abre `MapuLingua.exe`. |
+| Windows 10/11 (64 bits) | `MapuLingua-windows-x64.zip` (próximamente) | Descomprime la carpeta donde quieras (por ejemplo en Documentos) y abre `MapuLingua.exe`. |
 | Linux (64 bits) | `MapuLingua-linux-x64.tar.gz` | `tar xzf MapuLingua-linux-x64.tar.gz` y ejecuta `MapuLingua/MapuLingua`. |
 | Android 8 o superior | `MapuLingua-android.apk` | Abre el archivo en el teléfono y permite instalar aplicaciones de esta fuente. |
 
 Requisitos aproximados: 2 GB de RAM libres en PC y 3 GB de RAM en el teléfono; 1,5 GB de disco en PC y 1 GB en el
 teléfono. La primera apertura tarda unos segundos mientras se carga el modelo.
+
+## Modelos de traducción
+
+Cada aplicación trae un modelo incluido y funciona sin conexión desde el primer momento. En **Modelos** (pestaña en
+el escritorio, botón del chip en Android) puedes ver otros modelos: la aplicación mira la memoria de tu equipo **en
+el propio equipo** y te recomienda el que mejor calidad da sin ponerlo lento. Los modelos se descargan de la versión
+[`modelos`](../../releases/tag/modelos) de este repositorio, cifrados y con su firma comprobada.
+
+| Modelo | Para | Calidad (chrF++ es→mapu / mapu→es) | Velocidad | Memoria |
+|--------|------|-----------------------------------|-----------|---------|
+| `MDL_high` | Windows y Linux (incluido) | 41,0 / 49,8 | 75 ms por oración | 0,8 GB |
+| `MDL_low` | PC con poca memoria | 41,0 / 48,1 | 29 ms | 0,5 GB |
+| `MDL_mobile_low` | Android (incluido) | 41,5 / 48,4 | 39 ms | 0,6 GB |
+| `MDL_mobile_high` | Android con más memoria | 40,9 / 49,1 | 112 ms | 0,9 GB |
 
 ## Actualizaciones
 
