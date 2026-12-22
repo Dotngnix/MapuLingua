@@ -36,9 +36,10 @@ y se distribuyen bajo la licencia
 - No se permite el uso comercial.
 - Las obras derivadas deben compartirse con la misma licencia.
 
-El texto completo está en [`LICENCIA_MODELOS.txt`](LICENCIA_MODELOS.txt). El código de las aplicaciones es software
-libre bajo la licencia [GNU GPL 3.0](LICENSE); cada versión publicada incluye su código fuente
-(`MapuLingua-codigo-fuente-*.zip`).
+El texto completo está en [`LICENCIA_MODELOS.txt`](LICENCIA_MODELOS.txt). Las aplicaciones se distribuyen bajo la
+[Licencia Apache 2.0](LICENSE); toda redistribución debe conservar el aviso de autoría de [`NOTICE`](NOTICE). Los
+componentes de terceros que incluyen (con sus licencias) se listan en `LICENCIAS_TERCEROS.txt`, dentro de cada
+paquete de escritorio, y en «Acerca de» de la app Android.
 
 Fuentes de los modelos: NLLB-200 de Meta AI (CC BY-NC 4.0); corpus AVENUE de Duan et al. (2020), «A Resource for
 Computational Experiments on Mapudungun» (CC BY-NC-SA 3.0); diccionarios de Febres (1846), Valdivia (1606),

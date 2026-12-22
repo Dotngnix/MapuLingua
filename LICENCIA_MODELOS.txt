@@ -28,4 +28,4 @@ autores también deben ser reconocidos:
     Mapudungun», LREC — CC BY-NC-SA 3.0.
   - Diccionarios: Febres (1846), Valdivia (1606), Augusta (1916) y D. Araya (CC BY-SA 4.0).
 
-El código fuente de MapuLingua está bajo la licencia GNU GPL 3.0 (archivo LICENSE).
+El código de MapuLingua está bajo la Licencia Apache 2.0 (archivos LICENSE y NOTICE).
