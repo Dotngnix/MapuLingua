@@ -1,0 +1,31 @@
+MapuLingua — Licencia de los modelos y datos de traducción
+==========================================================
+
+Autor: dotnginx (https://github.com/Dotngnix)
+
+Los modelos de traducción de MapuLingua (motor neuronal «nllb-arn» en todas sus versiones:
+completa, recortada y liviana, y las tablas del motor estadístico) fueron creados y entrenados
+por dotnginx, y se distribuyen bajo la licencia
+
+    Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)
+    https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es
+    Texto legal: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.es
+
+Esto significa que puedes usarlos, copiarlos, modificarlos y redistribuirlos, siempre que:
+
+  1. ATRIBUCIÓN (obligatoria). Indiques en un lugar visible de tu aplicación, publicación o
+     derivado: «Modelos de traducción español ↔ mapudungun creados por dotnginx (MapuLingua),
+     CC BY-NC-SA 4.0», con un enlace a esta licencia, e indiques si hiciste cambios.
+  2. NO COMERCIAL. No los uses con fines comerciales.
+  3. COMPARTIR IGUAL. Si los modificas o entrenas algo a partir de ellos, distribuyas el
+     resultado bajo esta misma licencia.
+
+La licencia no es una elección libre: los modelos derivan de obras con estas licencias, cuyos
+autores también deben ser reconocidos:
+
+  - NLLB-200 (facebook/nllb-200-distilled-600M), Meta AI — CC BY-NC 4.0.
+  - Corpus AVENUE: Duan et al. (2020), «A Resource for Computational Experiments on
+    Mapudungun», LREC — CC BY-NC-SA 3.0.
+  - Diccionarios: Febres (1846), Valdivia (1606), Augusta (1916) y D. Araya (CC BY-SA 4.0).
+
+El código fuente de MapuLingua está bajo la licencia GNU GPL 3.0 (archivo LICENSE).
