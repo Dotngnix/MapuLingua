@@ -5,6 +5,9 @@
 MapuLingua traduce entre español y mapudungun **en tu propio equipo, sin internet**: el texto que escribes nunca
 sale de tu computador o teléfono. Usa un modelo neuronal entrenado especialmente para el mapudungun.
 
+🌐 **Sitio web:** [dotngnix.github.io/MapuLingua](https://dotngnix.github.io/MapuLingua/) ·
+☕ **[Invítame un café](https://paypal.me/dotngnix)**
+
 Este repositorio solo contiene las **versiones publicadas** de las aplicaciones. Las aplicaciones revisan aquí si hay
 una versión nueva y se actualizan solas (solo consultan el número de versión; no envían ningún dato tuyo).
 
@@ -60,5 +63,12 @@ paquete de escritorio, y en «Acerca de» de la app Android.
 Fuentes de los modelos: NLLB-200 de Meta AI (CC BY-NC 4.0); corpus AVENUE de Duan et al. (2020), «A Resource for
 Computational Experiments on Mapudungun» (CC BY-NC-SA 3.0); diccionarios de Febres (1846), Valdivia (1606),
 Augusta (1916) y D. Araya (CC BY-SA 4.0).
+
+## Apoya el proyecto
+
+MapuLingua es gratuito y sin publicidad, fruto de años de investigación. Si te sirve, puedes apoyar su desarrollo
+(más datos, mejores modelos y la versión para Windows):
+
+<p align="center"><a href="https://paypal.me/dotngnix"><b>☕ Invítame un café</b></a></p>
 
 > Las traducciones automáticas pueden tener errores. Cuando sea importante, revísalas con hablantes de mapudungun.

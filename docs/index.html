@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MapuLingua — Traductor español ↔ mapudungun gratis y sin conexión</title>
+  <meta name="description" content="MapuLingua es un traductor neuronal entre español y mapudungun que funciona sin internet en Android y Linux (Windows próximamente). Gratis, privado: tu texto nunca sale de tu equipo.">
+  <meta name="keywords" content="traductor mapudungun, traductor español mapudungun, mapudungun a español, mapuzungun, traductor mapuche, idioma mapuche, aplicación mapudungun, traductor sin conexión">
+  <meta name="author" content="dotnginx">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://dotngnix.github.io/MapuLingua/">
+  <meta name="theme-color" content="#0B3F52">
+  <link rel="icon" href="img/icono.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/icono-512.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:site_name" content="MapuLingua">
+  <meta property="og:title" content="MapuLingua — Traductor español ↔ mapudungun sin conexión">
+  <meta property="og:description" content="Traductor neuronal gratuito entre español y mapudungun. Funciona sin internet en Android y Linux; tu texto nunca sale de tu equipo.">
+  <meta property="og:url" content="https://dotngnix.github.io/MapuLingua/">
+  <meta property="og:image" content="https://dotngnix.github.io/MapuLingua/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ícono de MapuLingua y el texto «Traductor español ↔ mapudungun»">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MapuLingua — Traductor español ↔ mapudungun sin conexión">
+  <meta name="twitter:description" content="Traductor neuronal gratuito entre español y mapudungun, sin internet, para Android y Linux.">
+  <meta name="twitter:image" content="https://dotngnix.github.io/MapuLingua/img/og.png">
+
+  <link rel="stylesheet" href="estilo.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "MapuLingua",
+    "alternateName": "Traductor español mapudungun",
+    "description": "Traductor neuronal entre español y mapudungun que funciona sin conexión. El texto se traduce en el propio equipo.",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Android 8+, Linux",
+    "inLanguage": ["es", "arn"],
+    "softwareVersion": "1.0.0",
+    "url": "https://dotngnix.github.io/MapuLingua/",
+    "downloadUrl": "https://github.com/Dotngnix/MapuLingua/releases/latest",
+    "image": "https://dotngnix.github.io/MapuLingua/img/og.png",
+    "screenshot": "https://dotngnix.github.io/MapuLingua/img/app-es-mapu.webp",
+    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+    "author": {"@type": "Person", "name": "dotnginx", "url": "https://github.com/Dotngnix"},
+    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type": "Question", "name": "¿MapuLingua necesita internet para traducir?",
+       "acceptedAnswer": {"@type": "Answer", "text": "No. El modelo de traducción viene dentro de la aplicación y traduce en tu propio teléfono o computador. Solo se conecta para revisar si hay una versión nueva."}},
+      {"@type": "Question", "name": "¿Es gratis?",
+       "acceptedAnswer": {"@type": "Answer", "text": "Sí. MapuLingua es gratuito y no tiene publicidad. Si quieres apoyar el proyecto puedes invitarle un café al autor."}},
+      {"@type": "Question", "name": "¿En qué dispositivos funciona?",
+       "acceptedAnswer": {"@type": "Answer", "text": "En Android 8 o superior y en Linux de 64 bits. La versión para Windows 10 y 11 está en preparación."}},
+      {"@type": "Question", "name": "¿Qué tan buenas son las traducciones?",
+       "acceptedAnswer": {"@type": "Answer", "text": "Es un traductor automático y puede equivocarse, sobre todo con oraciones largas o variantes regionales. Cuando la traducción es importante, conviene revisarla con hablantes de mapudungun."}}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="barra">
+    <div class="contenedor barra-interior">
+      <a class="marca" href="./"><img src="img/icono.svg" alt="" width="34" height="34"><span>Mapu<strong>Lingua</strong></span></a>
+      <nav aria-label="Secciones">
+        <a href="#caracteristicas">Características</a>
+        <a href="#descargar">Descargar</a>
+        <a href="#preguntas">Preguntas</a>
+        <a class="boton-cafe chico" href="https://paypal.me/dotngnix" target="_blank" rel="noopener">☕ Invítame un café</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="portada">
+      <div class="contenedor portada-grilla">
+        <div>
+          <span class="insignia"><span class="punto"></span> Gratis · sin conexión · privado</span>
+          <h1>Traductor <span class="degradado">español ↔ mapudungun</span> en tu bolsillo</h1>
+          <p class="bajada">MapuLingua traduce entre español y mapudungun con un modelo neuronal entrenado especialmente
+            para el idioma mapuche. Funciona <strong>sin internet</strong>: tu texto se traduce en tu propio teléfono o
+            computador y nunca se envía a ningún servidor.</p>
+          <div class="acciones">
+            <a class="boton principal" href="#descargar">Descargar gratis</a>
+            <a class="boton secundario" href="https://github.com/Dotngnix/MapuLingua/releases/latest">Ver la última versión</a>
+          </div>
+          <p class="nota">Versión 1.0.0 · Android y Linux · Windows próximamente</p>
+        </div>
+        <div class="capturas" aria-label="Capturas de la aplicación Android">
+          <img src="img/app-es-mapu.webp" width="400" height="822" alt="MapuLingua en Android traduciendo una frase del español al mapudungun, con otras traducciones posibles">
+          <img src="img/app-mapu-es.webp" width="400" height="822" alt="MapuLingua en Android traduciendo del mapudungun al español">
+        </div>
+      </div>
+    </section>
+
+    <section id="caracteristicas" class="seccion">
+      <div class="contenedor">
+        <h2>Pensado para el mapudungun</h2>
+        <p class="seccion-bajada">El mapudungun tiene pocos recursos digitales. MapuLingua reúne años de trabajo con
+          diccionarios históricos y corpus paralelos para ofrecer un traductor que cualquiera puede usar.</p>
+        <div class="tarjetas">
+          <article class="tarjeta">
+            <div class="tarjeta-icono">⇄</div>
+            <h3>En ambas direcciones</h3>
+            <p>Del español al mapudungun y del mapudungun al español, con detección del idioma y hasta tres traducciones
+              alternativas cuando el modelo duda.</p>
+          </article>
+          <article class="tarjeta">
+            <div class="tarjeta-icono">✈</div>
+            <h3>Sin conexión</h3>
+            <p>El modelo viene dentro de la aplicación. Úsala en el campo, en el aula o en el avión: no necesita señal
+              ni datos móviles.</p>
+          </article>
+          <article class="tarjeta">
+            <div class="tarjeta-icono">🔒</div>
+            <h3>Privada</h3>
+            <p>Lo que escribes no sale de tu equipo. La aplicación solo se conecta para revisar si hay una versión nueva,
+              sin enviar ningún dato tuyo.</p>
+          </article>
+          <article class="tarjeta">
+            <div class="tarjeta-icono">⚡</div>
+            <h3>Rápida y liviana</h3>
+            <p>Traduce una oración en una fracción de segundo. Elige entre varios modelos: la app recomienda el mejor
+              según la memoria de tu equipo.</p>
+          </article>
+          <article class="tarjeta">
+            <div class="tarjeta-icono">↻</div>
+            <h3>Se actualiza sola</h3>
+            <p>Cuando hay una versión nueva, la aplicación te avisa y se actualiza. Las descargas van firmadas y se
+              comprueban antes de instalarse.</p>
+          </article>
+          <article class="tarjeta">
+            <div class="tarjeta-icono">✦</div>
+            <h3>Modelo propio</h3>
+            <p>Un modelo neuronal (NLLB) ajustado para el mapudungun y medido con oraciones que no vio al entrenar:
+              chrF++ ≈ 41 (español → mapudungun) y ≈ 48 (mapudungun → español) en los modelos de las aplicaciones.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="descargar" class="seccion alterna">
+      <div class="contenedor">
+        <h2>Descargar MapuLingua</h2>
+        <p class="seccion-bajada">Gratis, sin cuentas y sin publicidad. Elige tu sistema:</p>
+        <div class="descargas">
+          <article class="descarga">
+            <h3>Android</h3>
+            <p class="req">Android 8 o superior · 3 GB de RAM · ≈ 380 MB</p>
+            <a class="boton principal" href="https://github.com/Dotngnix/MapuLingua/releases/latest/download/MapuLingua-android.apk">Descargar APK</a>
+            <p class="pasos">Abre el archivo en tu teléfono y permite instalar aplicaciones de esta fuente cuando
+              Android lo pida.</p>
+          </article>
+          <article class="descarga">
+            <h3>Linux</h3>
+            <p class="req">64 bits · 2 GB de RAM libres · ≈ 710 MB</p>
+            <a class="boton principal" href="https://github.com/Dotngnix/MapuLingua/releases/latest/download/MapuLingua-linux-x64.tar.gz">Descargar .tar.gz</a>
+            <p class="pasos"><code>tar xzf MapuLingua-linux-x64.tar.gz</code> y abre <code>MapuLingua/MapuLingua</code>.</p>
+          </article>
+          <article class="descarga deshabilitada">
+            <h3>Windows</h3>
+            <p class="req">Windows 10 y 11 · 64 bits</p>
+            <span class="boton apagado" aria-disabled="true">Próximamente</span>
+            <p class="pasos">La versión para Windows está en preparación. Cuando esté lista aparecerá aquí y en las
+              versiones publicadas.</p>
+          </article>
+        </div>
+        <p class="nota centro">Todas las versiones, con sus notas y archivos, están en
+          <a href="https://github.com/Dotngnix/MapuLingua/releases">GitHub Releases</a>.</p>
+      </div>
+    </section>
+
+    <section class="seccion cafe">
+      <div class="contenedor cafe-caja">
+        <div>
+          <h2>¿Te sirve MapuLingua?</h2>
+          <p>Es un proyecto personal de años de investigación, gratuito y sin publicidad. Si te ayuda, puedes apoyar
+            su desarrollo (más datos, mejores modelos y la versión para Windows) invitándome un café.</p>
+        </div>
+        <a class="boton-cafe" href="https://paypal.me/dotngnix" target="_blank" rel="noopener">☕ Invítame un café</a>
+      </div>
+    </section>
+
+    <section id="preguntas" class="seccion">
+      <div class="contenedor angosto">
+        <h2>Preguntas frecuentes</h2>
+        <details>
+          <summary>¿Necesita internet para traducir?</summary>
+          <p>No. El modelo de traducción viene dentro de la aplicación y traduce en tu propio teléfono o computador.
+            Solo se conecta para revisar si hay una versión nueva o si quieres descargar otro modelo.</p>
+        </details>
+        <details>
+          <summary>¿Es gratis?</summary>
+          <p>Sí, es gratuito y no tiene publicidad ni cuentas. Si quieres apoyar el proyecto, puedes
+            <a href="https://paypal.me/dotngnix" target="_blank" rel="noopener">invitarme un café</a>.</p>
+        </details>
+        <details>
+          <summary>¿Qué tan buenas son las traducciones?</summary>
+          <p>Es un traductor automático y puede equivocarse, sobre todo con oraciones largas, nombres propios o
+            variantes regionales. Úsalo como apoyo y, cuando la traducción sea importante, revísala con hablantes de
+            mapudungun.</p>
+        </details>
+        <details>
+          <summary>¿Qué grafía del mapudungun usa?</summary>
+          <p>El modelo aprendió de textos escritos con distintas grafías del mapudungun, así que reconoce varias formas
+            de escribir una misma palabra y responde con las más frecuentes en sus datos.</p>
+        </details>
+        <details>
+          <summary>¿Por qué Android pide permiso para «instalar aplicaciones desconocidas»?</summary>
+          <p>Porque MapuLingua se distribuye directamente desde GitHub y no desde Google Play. La aplicación está
+            firmada siempre con la misma clave, y las actualizaciones se comprueban antes de instalarse.</p>
+        </details>
+        <details>
+          <summary>¿Puedo usar los modelos en mi propio proyecto?</summary>
+          <p>Sí, con fines no comerciales y dando crédito: los modelos se distribuyen bajo
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">CC BY-NC-SA 4.0</a> y debes indicar
+            «Modelos de traducción español ↔ mapudungun creados por dotnginx (MapuLingua)».</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="seccion alterna">
+      <div class="contenedor angosto">
+        <h2>Fuentes y créditos</h2>
+        <p>Los modelos de traducción fueron creados y entrenados por <strong>dotnginx</strong> a partir de NLLB-200 de
+          Meta AI, el corpus AVENUE de Duan et al. (2020) «A Resource for Computational Experiments on Mapudungun» y los
+          diccionarios de Febres (1846), Valdivia (1606), Augusta (1916) y D. Araya. Gracias a todas las personas que
+          han documentado y mantienen vivo el mapudungun.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-interior">
+      <p><strong>MapuLingua</strong> · Modelos de traducción creados por
+        <a href="https://github.com/Dotngnix">dotnginx</a> ·
+        <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">CC BY-NC-SA 4.0</a> · Aplicaciones bajo
+        <a href="https://github.com/Dotngnix/MapuLingua/blob/main/LICENSE">Apache 2.0</a></p>
+      <p><a href="https://github.com/Dotngnix/MapuLingua">GitHub</a> ·
+        <a href="https://paypal.me/dotngnix" target="_blank" rel="noopener">☕ Invítame un café</a></p>
+    </div>
+  </footer>
+</body>
+</html>

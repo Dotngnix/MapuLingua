@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<!-- Generado por apps/icono/generar_iconos.py: no editar a mano -->
+<defs><linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B3F52"/><stop offset="0.55" stop-color="#11657A"/><stop offset="1" stop-color="#2A9A9F"/></linearGradient><linearGradient id="naranjo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F29A5C"/><stop offset="1" stop-color="#D9652B"/></linearGradient><linearGradient id="brillo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".10"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient></defs>
+<rect width="512" height="512" rx="112" fill="url(#fondo)"/>
+<rect width="512" height="512" rx="112" fill="url(#brillo)"/>
+<g transform="translate(-4 -22)">
+<path fill="#FFFFFF" d="M150 112h170a44 44 0 0 1 44 44v104a44 44 0 0 1-44 44H226l-62 52v-52h-14a44 44 0 0 1-44-44V156a44 44 0 0 1 44-44z"/>
+<rect x="228.25" y="132.45" width="11.50" height="12.10" fill="#0E5A70"/>
+<rect x="216.75" y="143.95" width="34.50" height="12.10" fill="#0E5A70"/>
+<rect x="205.25" y="155.45" width="23.00" height="12.10" fill="#0E5A70"/>
+<rect x="239.75" y="155.45" width="23.00" height="12.10" fill="#0E5A70"/>
+<rect x="193.75" y="166.95" width="23.00" height="12.10" fill="#0E5A70"/>
+<rect x="251.25" y="166.95" width="23.00" height="12.10" fill="#0E5A70"/>
+<rect x="228.25" y="166.95" width="11.50" height="12.10" fill="#E07A3F"/>
+<rect x="182.25" y="178.45" width="23.00" height="12.10" fill="#0E5A70"/>
+<rect x="262.75" y="178.45" width="23.00" height="12.10" fill="#0E5A70"/>
+<rect x="216.75" y="178.45" width="34.50" height="12.10" fill="#E07A3F"/>
+<rect x="170.75" y="189.95" width="23.00" height="12.10" fill="#0E5A70"/>
+<rect x="274.25" y="189.95" width="23.00" height="12.10" fill="#0E5A70"/>
+<rect x="205.25" y="189.95" width="57.50" height="12.10" fill="#E07A3F"/>
+<rect x="182.25" y="201.45" width="23.00" height="12.10" fill="#0E5A70"/>
+<rect x="262.75" y="201.45" width="23.00" height="12.10" fill="#0E5A70"/>
+<rect x="216.75" y="201.45" width="34.50" height="12.10" fill="#E07A3F"/>
+<rect x="193.75" y="212.95" width="23.00" height="12.10" fill="#0E5A70"/>
+<rect x="251.25" y="212.95" width="23.00" height="12.10" fill="#0E5A70"/>
+<rect x="228.25" y="212.95" width="11.50" height="12.10" fill="#E07A3F"/>
+<rect x="205.25" y="224.45" width="23.00" height="12.10" fill="#0E5A70"/>
+<rect x="239.75" y="224.45" width="23.00" height="12.10" fill="#0E5A70"/>
+<rect x="216.75" y="235.95" width="34.50" height="12.10" fill="#0E5A70"/>
+<rect x="228.25" y="247.45" width="11.50" height="12.10" fill="#0E5A70"/>
+<path fill="url(#naranjo)" d="M268 266h110a36 36 0 0 1 36 36v62a36 36 0 0 1-36 36h-6v44l-50-44h-54a36 36 0 0 1-36-36v-62a36 36 0 0 1 36-36z"/>
+<circle cx="288" cy="333" r="13" fill="#FFFFFF"/>
+<circle cx="323" cy="333" r="13" fill="#FFFFFF"/>
+<circle cx="358" cy="333" r="13" fill="#FFFFFF"/>
+</g>
+</svg>
